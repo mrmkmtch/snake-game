@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>snake game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-board"></div>
+    <div class="instruction">
+        Use arrow keys to move. Eat red squares to grow. Don’t hit the wall or yourself. Reach 10 to win!</p>
+    </div>
+    <div class="game-info">
+        <div id="game-over-message" style="display: none;"></div>
+        <button id="reset-btn" style="display: none;">Restart Game</button>
+    </div>
+    
+    <div id="score-container">
+        <img src="https://img.icons8.com/color/48/000000/apple.png" alt="apple"/>
+        <span id="score">0</span>
+    </div>
+
+    <div id="high-score-container">
+        <img src="https://img.icons8.com/color/48/000000/trophy.png" alt="trophy"/>
+        <span id="high-score">0</span>
+    </div>
+
+    <div id="start-message">press the right arrow key to start</div>
+<script src="app.js"></script> 
+</body>
+</html>

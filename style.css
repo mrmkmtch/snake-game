@@ -1,0 +1,178 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to bottom, #d2f8d2, #a8e6cf);
+  margin: 0;
+  font-family: 'poppins', sans-serif;
+}
+
+.game-board {
+  display: grid;
+  grid-template-columns: repeat(20, 20px);
+  grid-template-rows: repeat(20, 20px);
+  gap: 0;
+  background-color: #004d00;
+  border: 6px solid #333;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+  margin: 20px auto;
+}
+
+.game-board div {
+  width: 20px;
+  height: 20px;
+  background-color: transparent;
+}
+
+.snake {
+  background: radial-gradient(circle at center, #6ebf8b 40%, #4caf50 100%);
+  border-radius: 50%;
+  box-shadow: inset 0 0 3px #3e8e41;
+  animation: pulse 0.8s ease-in-out infinite;
+  z-index: 2;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.snake.head {
+  position: relative;
+  background: linear-gradient(circle at center, #82e082, #4caf50);
+  border-radius: 50%;
+  box-shadow: 0 0 6px #72d277;
+  transform: none;
+  z-index: 3;
+}
+
+.snake.head {
+  position: relative;
+  background: none;
+  z-index: 3;
+}
+
+.snake.head::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background: radial-gradient(circle at center, #82e082, #4caf50);
+  border-radius: 50%;
+  box-shadow: 0 0 6px #72d277;
+  z-index: 2;
+}
+
+.snake.head::after {
+  content: '';
+  position: absolute;
+  top: 5px;
+  left: 6px;
+  width: 4px;
+  height: 4px;
+  background-color: black;
+  border-radius: 50%;
+  box-shadow: 8px 0 black;
+  z-index: 3;
+}
+
+
+.food {
+  position: relative;
+  background-color: transparent;
+}
+
+.food::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background-image: url('https://img.icons8.com/color/48/000000/apple.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  animation: applebounce 1.2s infinite ease-in-out;
+}
+
+@keyframes applebounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.snake, .snake.head, .food::before {
+  transition: all 0.1s ease;
+}
+
+.game-info {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+.instructions {
+  margin-top: 10px;
+  font-size: 1rem;
+  max-width: 400px;
+  color: #bbb;
+  text-align: center;
+  font-style: italic;
+}
+
+#score {
+  font-size: 1.5rem;
+  margin-top: 10px;
+  color: red;
+  text-shadow: 0 0 3px #00ff00;
+}
+
+#game-over-message {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-align: center;
+  color: #ff3333;
+  margin-top: 10px;
+  display: none;
+}
+
+#reset-btn {
+  padding: 8px 16px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  display: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#reset-btn:hover {
+  background-color: #45a049;
+  color: #000;
+}
+
+#score-container img,
+#high-score-container img {
+  width: 24px;
+  height: 24px;
+}
+
+#start-message{
+  font-size: 1rem;
+  color: #555;
+  margin-top: 12px;
+  font-style: normal;
+}
