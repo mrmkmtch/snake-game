@@ -34,14 +34,7 @@ body {
   z-index: 2;
 }
 
-@keyframes pulse {
-  0%, 100% {
-    transform: scale(1);
-  }
-  50% {
-    transform: scale(1.05);
-  }
-}
+
 
 .snake.head {
   position: relative;
@@ -83,7 +76,14 @@ body {
   box-shadow: 8px 0 black;
   z-index: 3;
 }
-
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
 
 .food {
   position: relative;

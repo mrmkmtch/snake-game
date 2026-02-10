@@ -48,7 +48,7 @@ function movesnake() {
     return;
   }
 
-  // Remove old head
+  
   cells[snake[snake.length - 1]].classList.remove('head');
 
   const isFood = cells[newHead].classList.contains("food");
