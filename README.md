@@ -11,9 +11,7 @@ https://git.generalassemb.ly/makadana/snake-game/assets/55128/8609c14e-5ff9-4668
 
 Getting started:
 
-GitHub repo link: 
-
-Deployed project link: <link>
+GitHub repo link: https://github.com/mrmkmtch/snake-game.git
 
 Attributions: This section should include links to any external resources (such as libraries or assets) you used to develop your application that require attribution. You can exclude this section if it does not apply to your application.
 Technologies used: List of the technologies used, for example: JavaScript, HTML, CSS, etc.
